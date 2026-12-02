@@ -15,11 +15,11 @@ function AdminDashboard() {
 
     const loadData = () => {
         Promise.all([
-            fetch("http://localhost:5000/items/admin", {
+            fetch("https://lostlink-backend-zltr.onrender.com/items/admin", {
                 headers: { Authorization: `Bearer ${token}` }
             }).then(res => res.json()),
 
-            fetch("http://localhost:5000/claims", {
+            fetch("https://lostlink-backend-zltr.onrender.com/claims", {
                 headers: { Authorization: `Bearer ${token}` }
             }).then(res => res.json())
         ])
@@ -29,7 +29,7 @@ function AdminDashboard() {
             })
             .catch(() => console.log("Failed to load admin data"));
 
-        fetch("http://localhost:5000/auth/users")
+        fetch("https://lostlink-backend-zltr.onrender.com/auth/users")
             .then(res => res.json())
             .then(data => setUsers(data))
             .catch(() => console.log("Failed to load users"));
@@ -65,7 +65,7 @@ function AdminDashboard() {
 
     const updateItemStatus = async (id, status) => {
         const response = await fetch(
-            `http://localhost:5000/items/${id}/status`,
+            `https://lostlink-backend-zltr.onrender.com/items/${id}/status`,
             {
                 method: "PUT",
                 headers: {
@@ -81,7 +81,7 @@ function AdminDashboard() {
 
     const updateClaimStatus = async (id, status) => {
         const response = await fetch(
-            `http://localhost:5000/claims/${id}/status`,
+            `https://lostlink-backend-zltr.onrender.com/claims/${id}/status`,
             {
                 method: "PUT",
                 headers: {

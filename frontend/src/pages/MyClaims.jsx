@@ -16,7 +16,7 @@ function MyClaims() {
             return;
         }
 
-        fetch("http://localhost:5000/claims", {
+        fetch("https://lostlink-backend-zltr.onrender.com/claims", {
             headers: {
                 Authorization: `Bearer ${token}`
             }

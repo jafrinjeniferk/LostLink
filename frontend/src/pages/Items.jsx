@@ -11,7 +11,7 @@ function Items() {
     const navigate = useNavigate();
 
     useEffect(() => {
-        fetch("http://localhost:5000/items")
+        fetch("https://lostlink-backend-zltr.onrender.com/items")
             .then(response => response.json())
             .then(data => {
                 setItems(data);
@@ -168,13 +168,13 @@ function Items() {
                                     }}
                                     onClick={() =>
                                         setSelectedImage(
-                                            `http://localhost:5000/uploads/${item.image}`
+                                            `https://lostlink-backend-zltr.onrender.com/uploads/${item.image}`
                                         )
                                     }
                                 >
 
                                     <img
-                                        src={`http://localhost:5000/uploads/${item.image}`}
+                                        src={`https://lostlink-backend-zltr.onrender.com/uploads/${item.image}`}
                                         alt={item.name}
                                         style={{
                                             width: "100%",

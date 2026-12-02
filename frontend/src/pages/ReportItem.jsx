@@ -49,7 +49,7 @@ function ReportItem() {
             }
 
             const response = await fetch(
-                "http://localhost:5000/items",
+                "https://lostlink-backend-zltr.onrender.com/items",
                 {
                     method: "POST",
 

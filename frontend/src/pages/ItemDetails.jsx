@@ -40,7 +40,7 @@ function ItemDetails() {
             try {
 
                 const itemResponse = await fetch(
-                    `http://localhost:5000/items/${id}`
+                    `https://lostlink-backend-zltr.onrender.com/items/${id}`
                 );
 
                 const itemData = await itemResponse.json();
@@ -61,7 +61,7 @@ function ItemDetails() {
                     this user's claim for this item
                 */
                 const claimsResponse = await fetch(
-                    "http://localhost:5000/claims"
+                    "https://lostlink-backend-zltr.onrender.com/claims"
                 );
 
                 const claimsData = await claimsResponse.json();
@@ -119,7 +119,7 @@ function ItemDetails() {
         try {
 
             const response = await fetch(
-                "http://localhost:5000/claims",
+                "https://lostlink-backend-zltr.onrender.com/claims",
                 {
                     method: "POST",
 

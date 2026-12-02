@@ -18,9 +18,9 @@ function Dashboard() {
         }
 
         Promise.all([
-            fetch("http://localhost:5000/items"),
+            fetch("https://lostlink-backend-zltr.onrender.com/items"),
 
-            fetch("http://localhost:5000/claims", {
+            fetch("https://lostlink-backend-zltr.onrender.com/claims", {
                 headers: {
                     Authorization: `Bearer ${token}`
                 }

@@ -23,7 +23,7 @@ function Login() {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/auth/login",
+                "https://lostlink-backend-zltr.onrender.com/auth/login",
                 {
                     method: "POST",
                     headers: {
