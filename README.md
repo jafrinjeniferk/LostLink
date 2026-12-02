@@ -2,6 +2,10 @@
 
 LostLink is a full-stack web application designed to help students report, browse, and claim lost and found items in a campus environment. It provides a centralized platform for managing item reports and claims with an admin verification system.
 
+## 🌐 Live Demo
+
+**[Visit LostLink – Live Website](https://lost-link-lyart.vercel.app/)**
+
 ## Features
 
 - **User Authentication** – User registration and login.
@@ -28,6 +32,11 @@ LostLink is a full-stack web application designed to help students report, brows
 ### Database
 - MySQL
 
+### Deployment
+- Vercel – Frontend hosting
+- Render – Backend hosting
+- Railway – Cloud database hosting
+
 ## Project Structure
 
 ```text
@@ -37,6 +46,7 @@ LostLink/
 │   └── ...
 ├── backend/
 │   ├── routes/
+│   ├── config/
 │   ├── ...
 │   └── server.js
 └── README.md
@@ -58,7 +68,7 @@ cd backend
 npm install
 ```
 
-Configure your database connection settings and create the required MySQL database and tables.
+Configure your database connection settings in the `.env` file and ensure the required MySQL database and tables are available.
 
 Start the backend server:
 
@@ -80,4 +90,26 @@ Open the local URL provided by Vite in your browser.
 
 ## Database
 
-Lost
+LostLink uses MySQL to store and manage application data.
+
+The database contains the following main tables:
+
+- **users** – Stores registered user information.
+- **items** – Stores lost and found item reports.
+- **claims** – Stores claim requests submitted by users.
+
+## Deployment
+
+The application is deployed using the following services:
+
+- **Frontend:** [Vercel](https://lost-link-lyart.vercel.app/)
+- **Backend:** [Render](https://lostlink-backend-zltr.onrender.com)
+- **Database:** Railway MySQL
+
+## GitHub Repository
+
+[View LostLink Source Code](https://github.com/jafrinjeniferk/LostLink)
+
+---
+
+Developed as a Full Stack Web Development Project.
